@@ -1,0 +1,18 @@
+#pic {
+      width: 150px;
+      border-radius: 50%;
+      transition: transform 0.3s ease, border-radius 0.3s ease;
+      cursor: pointer;
+    }
+
+    #pic.clicked {
+      transform: scale(1.1);
+      border-radius: 85%;
+    }
+    ul li:hover {
+      font-weight: bold;
+      color: darkblue;
+    }
+.nav{
+    font-size: 300px;
+}
